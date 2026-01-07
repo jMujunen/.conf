@@ -1,0 +1,12 @@
+[submodule ".config"]
+	path = .config
+	url = https://github.com/jMujunen/.config.git
+[submodule "bash-scripts"]
+	path = bash-scripts
+	url = https://github.com/jMujunen/bash-scripts.git
+[submodule "standalone-python"]
+	path = standalone-python
+	url = https://github.com/jMujunen/standalone-python.git
+[submodule "Bash-scripts"]
+	path = Bash-scripts
+	url = https://github.com/jMujunen/Bash-scripts.git
